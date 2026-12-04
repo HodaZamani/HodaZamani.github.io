@@ -37,10 +37,11 @@
       description:
         - Operating System Concepts
         - Operating System Lab 
-    - title: Lecturer at the University 
-      institution: Najafabad Institute of Higher Education, Isfahan, Iran
+    - title: Associate Lecturer at the University 
+      institution: Iran
       year: 2018
       description:
+        - Reinforcement Learning and Decision Making
         - C and C++ programming languages
         - Python programming language 
 - title: Skills
