@@ -47,7 +47,7 @@ leading international publishers.
 <li><strong>Reviewer</strong> for papers published in reputable ISI-indexed journals, including IEEE, Elsevier, Springer, and other leading publishers.</li>
 </ul>
 
-<h3><b>Professional Membership and Academic Service</b></h3>
+<h3><b>Academic Service and Professional Membership</b></h3>
 <ul>
 <li>Academic Editor, <a href="https://digitalhealth.plos.org/">PLOS Digital Health</a></li>
 <li>Editorial Board Member, <a href="https://www.sciltp.com/journals/bci/editorial-board">Bulletin of Computational Intelligence</a></li>
