@@ -49,7 +49,7 @@ leading international publishers.
 <li><strong>Reviewer</strong> for papers published in reputable ISI-indexed journals, including IEEE, Elsevier, Springer, and other leading publishers.</li>
 </ul>
 
-<h3><b>Academic Service and Professional Membership</b></h3>
+<h3><b>Professional Membership</b></h3>
 <ul>
 <li>Member of <a href="https://usern.org/">Universal Scientific Education and Research Network (USERN)</a> since 2015.</li>
 <li>Director of <strong>Intelligent Big Data Analysis in Medicine (IBDAM)</strong> research group since 2016.</li>
