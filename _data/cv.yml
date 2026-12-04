@@ -105,13 +105,10 @@
       items: 
         - Best PhD researcher award 
         - Best theory paper over three years (2020-2022) from Elsevier
-    - year: 2024
+    - year: Since 2024
       items: 
         - Recognized as a Top 2% Scientist by Elsevier and Stanford University in Artificial Intelligence and Image Processing, 2024
-        - First Ph.D. graduate, Faculty of Computer Science, IAUN University; recognized among the Top 2% Scientists Worldwide in Artificial Intelligence and Image Processing
-    - year: 2025
-      items: 
-        - Recognized as a Top 2% Scientist by Elsevier and Stanford University in Artificial Intelligence and Image Processing, 2025             
+        - First Ph.D. graduate, Faculty of Computer Science, IAUN University; recognized among the Top 2% Scientists Worldwide in Artificial Intelligence and Image Processing            
 - title: Academic Interests
   type: nested_list
   contents:
