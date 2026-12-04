@@ -89,9 +89,8 @@ I welcome collaborations with researchers, clinicians, and industry partners wor
 <a href="mailto:hoda_zamani@yahoo.com">hoda_zamani@yahoo.com</a>
 </p>
 </div>
-
-    <p style="margin-bottom:0;">
-        📧 <strong>Email:</strong>
-        <a href="mailto:hoda_zamani@yahoo.com">hoda_zamani@yahoo.com</a>
-    </p>
-</div>
+<p style="margin-bottom:0;">
+  <strong>Email:</strong>
+  <a href="mailto:hoda_zamani@yahoo.com">hoda_zamani@yahoo.com</a>
+  </p>
+  </div>
