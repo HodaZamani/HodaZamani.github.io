@@ -23,7 +23,8 @@
 - title: Experience
   type: time_table
   contents: 
-    - title: Medical Data Analysis and Advisor at Najafabad Clinic 
+    - title: Medical Data Analysis and Advisor
+      institution:  Najafabad Clinic 
       year: 2020 - Present
     - title: Senior Researcher
       institution: Big Data Research Center & Faculty of Computer, Najafabad Branch
