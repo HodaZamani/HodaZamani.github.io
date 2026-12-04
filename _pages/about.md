@@ -62,40 +62,15 @@ social: true  # includes social icons at the bottom of the page
   </li>
   <li><strong>Reviewer</strong> for papers published in reputable ISI journals, including IEEE, Elsevier, Springer, and other leading publishers.</li>
 </ul>
-
-
-<h3><strong>Professional Membership and Academic Service</strong></h3>
+<h3>Professional Membership and Academic Service</h3>
 
 <ul>
-  <li>
-    <strong>Academic Editor</strong>,
-    <a href="https://digitalhealth.plos.org/" target="_blank" rel="noopener noreferrer">
-      <em>PLOS Digital Health</em>
-    </a>
-  </li>
-
-  <li>
-    <strong>Editorial Board Member</strong>,
-    <a href="https://www.sciltp.com/journals/bci/editorial-board" target="_blank" rel="noopener noreferrer">
-      <em>Bulletin of Computational Intelligence</em>
-    </a>
-  </li>
-
-  <li>
-    Member of the <strong>Universal Scientific Education and Research Network (USERN)</strong> since 2015.
-  </li>
-
-  <li>
-    Director of the <strong>Intelligent Big Data Analysis in Medicine (IBDAM)</strong> research group since 2016.
-  </li>
-
-  <li>
-    Member of <strong>IEEE</strong> since 2019.
-  </li>
-
-  <li>
-    Member of the <strong>International Association of Engineers (IAENG)</strong>.
-  </li>
+<li>Academic Editor, PLOS Digital Health</li>
+<li>Editorial Board Member, Bulletin of Computational Intelligence</li>
+<li>Member of Universal Scientific Education and Research Network (USERN) since 2015.</li>
+<li>Director of Intelligent Big Data Analysis in Medicine (IBDAM) research group since 2016.</li>
+<li>Member of IEEE since 2019.</li>
+<li>Member of International Association of Engineers (IAENG).</li>
 </ul>
 
 
