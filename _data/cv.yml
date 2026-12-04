@@ -108,7 +108,10 @@
     - year: Since 2024
       items: 
         - Recognized as a Top 2% Scientist by Elsevier and Stanford University in Artificial Intelligence and Image Processing, 2024
-        - First Ph.D. graduate, Faculty of Computer Science, IAUN University; recognized among the Top 2% Scientists Worldwide in Artificial Intelligence and Image Processing            
+        - First Ph.D. graduate, Faculty of Computer Science, IAUN University; recognized among the Top 2% Scientists Worldwide in Artificial Intelligence and Image Processing      
+    - year: 2026
+      items: Highly Ranked Scholar™ among the top 0.05% of scholars worldwide
+
 - title: Academic Interests
   type: nested_list
   contents:
