@@ -65,18 +65,18 @@ social: true  # includes social icons at the bottom of the page
 
 <h3><b>Professional Membership</b></h3>
 <ul>
-    <li>
+  <li>
     <strong>Academic Editor</strong>,
     <a href="https://www.sciltp.com/journals/bci/editorial-board" target="_blank" rel="noopener">
         <em>PLOS Digital Health</em>
-    </a>
-</li> 
+      </a>
+    </li> 
     <li>
     <strong>Editorial Board Member</strong>,
     <a href="https://www.sciltp.com/journals/bci/editorial-board" target="_blank" rel="noopener">
         <em>Bulletin of Computational Intelligence</em>
-    </a>
-</li> 
+      </a>
+      </li> 
   <li>Member of <strong>Universal Scientific Education and Research Network (USERN)</strong> from 2015 to present.</li>
   <li>Director manager of <strong>Intelligent Big Data Analysis in Medicine (IBDAM)</strong> research group from 2016 to present.</li>
   <li>Member of <strong>IEEE</strong> from 2019.</li>
