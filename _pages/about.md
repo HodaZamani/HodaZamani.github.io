@@ -71,7 +71,7 @@ social: true  # includes social icons at the bottom of the page
   <li>Director of Intelligent Big Data Analysis in Medicine (IBDAM) research group since 2016.</li>
   <li>Member of <a href="https://www.ieee.org/">IEEE</a> since 2019.</li>
   <li>Member of <a href="https://www.iaeng.org/">International Association of Engineers (IAENG)</a>.</li>
-</ul>
+  </ul>
 
 <div style="background:#eef5ff; color:#1f2937; padding:25px; border-radius:10px; margin:30px 0; border-left:6px solid #2563eb;">
     <h3 style="margin-top:0; color:#1d4ed8;">Open for Research Collaboration</h3>
