@@ -84,8 +84,6 @@ I welcome collaborations with researchers, clinicians, and industry partners wor
 <strong>advanced deep learning architectures</strong>, particularly for applications in
 <strong>green energy</strong>, <strong>medical diagnosis</strong>, and
 <strong>neurological disorders</strong>.
-</p>
-
 <p style="margin-bottom:0;">
 📧 <strong>Email:</strong>
 <a href="mailto:hoda_zamani@yahoo.com">hoda_zamani@yahoo.com</a>
