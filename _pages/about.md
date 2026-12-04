@@ -75,15 +75,23 @@ social: true  # includes social icons at the bottom of the page
 </ul>
 
 <div style="background:#eef5ff; color:#1f2937; padding:25px; border-radius:10px; margin:30px 0; border-left:6px solid #2563eb;">
-    <h3 style="margin-top:0; color:#1d4ed8;">Open for Research Collaboration</h3>
 
-    <p style="margin-bottom:15px;">
-        I welcome collaborations with researchers, clinicians, and industry partners working in
-        <strong>optimization</strong>, <strong>quantum computing</strong>, and
-        <strong>advanced deep learning architectures</strong>, particularly for applications in
-        <strong>green energy</strong>, <strong>medical diagnosis</strong>, and
-        <strong>neurological disorders</strong>.
-    </p>
+<h3 style="margin-top:0; color:#1d4ed8;">Open for Research Collaboration</h3>
+
+<p style="margin-bottom:15px;">
+I welcome collaborations with researchers, clinicians, and industry partners working in
+<strong>optimization</strong>, <strong>quantum computing</strong>, and
+<strong>advanced deep learning architectures</strong>, particularly for applications in
+<strong>green energy</strong>, <strong>medical diagnosis</strong>, and
+<strong>neurological disorders</strong>.
+</p>
+
+<p style="margin-bottom:0;">
+📧 <strong>Email:</strong>
+<a href="mailto:hoda_zamani@yahoo.com">hoda_zamani@yahoo.com</a>
+</p>
+
+</div>
 
     <p style="margin-bottom:0;">
         📧 <strong>Email:</strong>
