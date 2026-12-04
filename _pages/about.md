@@ -62,9 +62,6 @@ social: true  # includes social icons at the bottom of the page
   </li>
   <li><strong>Reviewer</strong> for papers published in reputable ISI journals, including IEEE, Elsevier, Springer, and other leading publishers.</li>
 </ul>
-<h3>Professional Membership and Academic Service</h3>
-
-<ul>
 
 <h3>Professional Membership and Academic Service</h3>
 
