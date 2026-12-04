@@ -63,14 +63,15 @@ social: true  # includes social icons at the bottom of the page
   <li><strong>Reviewer</strong> for papers published in reputable ISI journals, including IEEE, Elsevier, Springer, and other leading publishers.</li>
 </ul>
 
-<h3>Professional Membership and Academic Service</h3>
+<h3><b>Professional Membership and Academic Service</b></h3>
 <ul>
   <li>Academic Editor, <a href="https://digitalhealth.plos.org/">PLOS Digital Health</a></li>
   <li>Editorial Board Member, <a href="https://www.sciltp.com/journals/bci/editorial-board">Bulletin of Computational Intelligence</a></li>
   <li>Member of <a href="https://usern.org/">Universal Scientific Education and Research Network (USERN)</a> since 2015.</li>
   <li>Director of Intelligent Big Data Analysis in Medicine (IBDAM) research group since 2016.</li>
   <li>Member of <a href="https://www.ieee.org/">IEEE</a> since 2019.</li>
-  <li>Member of <a href="https://www.iaeng.org/">International Association of Engineers (IAENG)</a>.</li>
+  <li>Member of <a href="https://www.iaeng.org/">International Association of Engineers (IAENG)</a>.
+  </li>
   </ul>
 
 <div style="background:#eef5ff; color:#1f2937; padding:25px; border-radius:10px; margin:30px 0; border-left:6px solid #2563eb;">
