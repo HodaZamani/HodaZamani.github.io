@@ -63,26 +63,41 @@ social: true  # includes social icons at the bottom of the page
   <li><strong>Reviewer</strong> for papers published in reputable ISI journals, including IEEE, Elsevier, Springer, and other leading publishers.</li>
 </ul>
 
-<h3><b>Professional Membership</b></h3>
+
+<h3><strong>Professional Membership and Academic Service</strong></h3>
+
 <ul>
   <li>
     <strong>Academic Editor</strong>,
-    <a href="https://www.sciltp.com/journals/bci/editorial-board" target="_blank" rel="noopener">
-        <em>PLOS Digital Health</em>
-      </a>
-    </li> 
-    <li>
-    <strong>Editorial Board Member</strong>,
-    <a href="https://www.sciltp.com/journals/bci/editorial-board" target="_blank" rel="noopener">
-        <em>Bulletin of Computational Intelligence</em>
-      </a>
-      </li> 
-  <li>Member of <strong>Universal Scientific Education and Research Network (USERN)</strong> from 2015 to present.</li>
-  <li>Director manager of <strong>Intelligent Big Data Analysis in Medicine (IBDAM)</strong> research group from 2016 to present.</li>
-  <li>Member of <strong>IEEE</strong> from 2019.</li>
-  <li>Member of the International Association of Engineers (IAENG).</li>
+    <a href="https://digitalhealth.plos.org/" target="_blank" rel="noopener noreferrer">
+      <em>PLOS Digital Health</em>
+    </a>
+  </li>
 
+  <li>
+    <strong>Editorial Board Member</strong>,
+    <a href="https://www.sciltp.com/journals/bci/editorial-board" target="_blank" rel="noopener noreferrer">
+      <em>Bulletin of Computational Intelligence</em>
+    </a>
+  </li>
+
+  <li>
+    Member of the <strong>Universal Scientific Education and Research Network (USERN)</strong> since 2015.
+  </li>
+
+  <li>
+    Director of the <strong>Intelligent Big Data Analysis in Medicine (IBDAM)</strong> research group since 2016.
+  </li>
+
+  <li>
+    Member of <strong>IEEE</strong> since 2019.
+  </li>
+
+  <li>
+    Member of the <strong>International Association of Engineers (IAENG)</strong>.
+  </li>
 </ul>
+
 
 <div style="background:#eef5ff; color:#1f2937; padding:25px; border-radius:10px; margin:30px 0; border-left:6px solid #2563eb;">
     <h3 style="margin-top:0; color:#1d4ed8;">Open for Research Collaboration</h3>
