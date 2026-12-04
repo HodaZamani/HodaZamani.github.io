@@ -66,7 +66,7 @@ social: true  # includes social icons at the bottom of the page
 <h3><b>Professional Membership</b></h3>
 <ul>
     <li>
-    <strong>Editorial Board Member</strong>,
+    <strong>Academic Editor</strong>,
     <a href="https://www.sciltp.com/journals/bci/editorial-board" target="_blank" rel="noopener">
         <em>PLOS Digital Health</em>
     </a>
