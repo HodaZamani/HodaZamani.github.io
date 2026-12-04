@@ -111,16 +111,7 @@
         - First Ph.D. graduate, Faculty of Computer Science, IAUN University; recognized among the Top 2% Scientists Worldwide in Artificial Intelligence and Image Processing
     - year: 2025
       items: 
-        - Recognized as a Top 2% Scientist by Elsevier and Stanford University in Artificial Intelligence and Image Processing, 2025         
-         
-- title: Professional Associations and Membership
-  type: list
-  contents:
-    - Senior Researcher at the Big Data Research Center (2018–Present)
-    - Member of IEEE  
-    - Member of the International Association of Engineers
-    - <a href="https://usern.tums.ac.ir/">Member of Universal Scientific Education and Research Network</a>   
-    - <a href="https://usern.tums.ac.ir/Group/Info/IBDAM">Member and managing director of the Intelligent Big Data Analysis in Medicine group</a>    
+        - Recognized as a Top 2% Scientist by Elsevier and Stanford University in Artificial Intelligence and Image Processing, 2025             
 - title: Academic Interests
   type: nested_list
   contents:
@@ -132,6 +123,8 @@
   contents:
     - Academic Editor, <a href="https://digitalhealth.plos.org/">PLOS Digital Health</a>
     - Editorial Board Member, <a href="https://www.sciltp.com/journals/bci/editorial-board">Bulletin of Computational Intelligence</a>
+    - Senior Researcher at the Big Data Research Center (2018–Present)
+    - Medical Data Analysis and Advisor (2020–Present)
     - Member of <a href="https://usern.org/">Universal Scientific Education and Research Network (USERN)</a> since 2015
     - Director of Intelligent Big Data Analysis in Medicine (IBDAM) research group since 2016
     - Member of <a href="https://www.ieee.org/">IEEE</a> since 2019
