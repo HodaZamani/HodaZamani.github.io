@@ -36,13 +36,13 @@ leading international publishers.
 
 <h3><b>Professional Experience</b></h3>
 <ul>
-<li><strong>Senior Researcher</strong>, Big Data Research Center (2016 – Present)</li>
+<li><strong>Senior Researcher</strong>, Big Data Research Center (2018 – Present)</li>
 <li>
 <a href="https://hodazamani.github.io/Courses/" target="_blank">
 <strong>Associate Lecturer</strong> at Najafabad University
 </a>
 </li>
-<li><strong>Intelligent Medical Data Analysis and Advisor at Najafabad Clinic</strong> (2018 – Present)</li>
+<li><strong>Intelligent Medical Data Analysis and Advisor at Najafabad Clinic</strong> (2020 – Present)</li>
 </ul>
 
 <h3><b>Academic Activity</b></h3>
