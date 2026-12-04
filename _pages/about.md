@@ -42,6 +42,8 @@ leading international publishers.
 
 <h3><b>Academic Activity</b></h3>
 <ul>
+<li>Academic Editor, <a href="https://digitalhealth.plos.org/">PLOS Digital Health</a></li>
+<li>Editorial Board Member, <a href="https://www.sciltp.com/journals/bci/editorial-board">Bulletin of Computational Intelligence</a></li>
 <li><strong>Technical Program Committee Member</strong>, <a href="https://www.micad.org/committee.html" target="_blank"><em>Medical Imaging and Computer-Aided Diagnosis (MICAD)</em></a>, Edinburgh, UK, since 2025.</li>
 <li><strong>Program Committee Member</strong>, <em>Medical Image Understanding and Analysis (MIUA)</em>, Ireland, 2026.</li>
 <li><strong>Reviewer</strong> for papers published in reputable ISI-indexed journals, including IEEE, Elsevier, Springer, and other leading publishers.</li>
@@ -49,8 +51,6 @@ leading international publishers.
 
 <h3><b>Academic Service and Professional Membership</b></h3>
 <ul>
-<li>Academic Editor, <a href="https://digitalhealth.plos.org/">PLOS Digital Health</a></li>
-<li>Editorial Board Member, <a href="https://www.sciltp.com/journals/bci/editorial-board">Bulletin of Computational Intelligence</a></li>
 <li>Member of <a href="https://usern.org/">Universal Scientific Education and Research Network (USERN)</a> since 2015.</li>
 <li>Director of <strong>Intelligent Big Data Analysis in Medicine (IBDAM)</strong> research group since 2016.</li>
 <li>Member of <a href="https://www.ieee.org/">IEEE</a> since 2019.</li>
